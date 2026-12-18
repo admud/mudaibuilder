@@ -20,3 +20,8 @@ Before launch:
 2. Add the S$1,250 payment link.
 3. Test every external link.
 4. Add the production URL to the page metadata.
+
+## Open resources
+
+- [Taste Index](https://github.com/admud/taste-index) — compare landing pages, find design references and try the critique skill.
+- [AI Builder Playbook](https://github.com/admud/ai-builder-playbook) — follow worked examples and verify changes with Claude Code or Codex.
